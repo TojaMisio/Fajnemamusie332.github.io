@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria Informacyjna</title>
+    <style>
+        body {
+            background-color: #ffffff; /* Bardzo jasne, niemal rażące tło */
+            color: #333;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            padding: 50px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 40px 0;
+        }
+        .card {
+            background: #fcfcfc;
+            border: 1px solid #f0f0f0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+        }
+        .card img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+        }
+        .card-content {
+            padding: 20px;
+        }
+        .card-content h3 {
+            margin: 0 0 10px 0;
+            color: #000;
+        }
+        .card-content p {
+            margin: 5px 0;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Galeria Modeli AI</h1>
+        <p>Przeglądaj nasze najnowsze generacje</p>
+    </header>
+    <div class="gallery">
+        <!-- Przykład karty 1 -->
+        <div class="card">
+            <img src="placeholder1.jpg" alt="Model 1">
+            <div class="card-content">
+                <h3>Imię: Elena</h3>
+                <p>Wiek: 24</p>
+                <p>Opis: Model wygenerowany w stylu fotorealistycznym.</p>
+            </div>
+        </div>
+        <!-- Przykład karty 2 -->
+        <div class="card">
+            <img src="placeholder2.jpg" alt="Model 2">
+            <div class="card-content">
+                <h3>Imię: Sophia</h3>
+                <p>Wiek: 22</p>
+                <p>Opis: Model w stylu cyberpunkowym.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
